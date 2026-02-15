@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Kiruthick - Full Stack Developer">
+    <title>Kiruthick | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div id="car-bg" class="car-background">
+        <iframe id="sketchfab-bg" title="McLaren F1 GTR Longtail Background" frameborder="0"
+            allow="autoplay; fullscreen; xr-spatial-tracking" mozallowfullscreen="true" webkitallowfullscreen="true"
+            data-src="https://sketchfab.com/models/4139fefc9567492dac64303b247719b8/embed?autospin=0.35&autostart=1&transparent=1&ui_animations=0&ui_infos=0&ui_stop=0&ui_inspector=0&ui_watermark_link=0&ui_watermark=0&ui_ar=0&ui_help=0&ui_settings=0&ui_vr=0&ui_fullscreen=0&ui_annotations=0&ui_color=FF1801&scrollwheel=0&camera=0&fov=0.9&preload=1">
+        </iframe>
+    </div>
+
+    <header class="site-header">
+        <nav class="nav-container container" aria-label="Primary">
+            <a href="#hero" class="logo">Kiruthick</a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Open navigation menu">Menu</button>
+            <ul id="site-nav" class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">FULL STACK DEVELOPER</p>
+                    <h1 style="font-size: clamp(4rem, 10vw, 8rem); font-style: italic; letter-spacing: -0.02em;">
+                        KIRUTHICK</h1>
+                    <p class="hero-copy">Building polished digital products that feel effortless.</p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Work</a>
+                        <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                    </div>
+                </div>
+                <aside class="hero-card reveal delay-1">
+                    <p class="card-label">Currently</p>
+                    <h2>Open to freelance and full-time roles</h2>
+                    <ul>
+                        <li>Shipping web apps with React + Node.js</li>
+                        <li>Improving design systems and frontend performance</li>
+                        <li>Mentoring juniors and reviewing architecture</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container split">
+                <div class="reveal">
+                    <p class="eyebrow">ABOUT</p>
+                    <h2 class="section-title">A builder focused on impact, not noise.</h2>
+                </div>
+                <div class="reveal delay-1">
+                    <p>I am a developer with a strong product mindset. I like turning ambiguous requirements into
+                        reliable systems, and I care deeply about accessibility, speed, and maintainability.</p>
+                    <p>Across projects, I prioritize clear communication, measurable outcomes, and code that teams can
+                        confidently evolve.</p>
+                    <div class="stats">
+                        <article>
+                            <h3>4+</h3>
+                            <p>Years building web products</p>
+                        </article>
+                        <article>
+                            <h3>20+</h3>
+                            <p>Projects delivered end-to-end</p>
+                        </article>
+                        <article>
+                            <h3>99%</h3>
+                            <p>Client satisfaction on final handoffs</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="skills" class="section section-soft">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">TOOLKIT</p>
+                    <h2 class="section-title">Core skills and technologies</h2>
+                </div>
+                <div class="skills-grid reveal delay-1">
+                    <span class="skill">JavaScript</span>
+                    <span class="skill">TypeScript</span>
+                    <span class="skill">React</span>
+                    <span class="skill">Next.js</span>
+                    <span class="skill">Node.js</span>
+                    <span class="skill">Express</span>
+                    <span class="skill">PostgreSQL</span>
+                    <span class="skill">MongoDB</span>
+                    <span class="skill">REST APIs</span>
+                    <span class="skill">GitHub Actions</span>
+                    <span class="skill">Testing</span>
+                    <span class="skill">Figma</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">PROJECTS</p>
+                    <h2 class="section-title">Selected work</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project reveal">
+                        <p class="project-tag">SaaS Dashboard</p>
+                        <h3>MetricFlow Analytics</h3>
+                        <p>A live KPI dashboard with role-based access, interactive data filters, and report exports for
+                            product teams.</p>
+                        <div class="project-links">
+                            <a href="#" class="text-link">Live Demo</a>
+                            <a href="#" class="text-link">GitHub</a>
+                        </div>
+                    </article>
+                    <article class="project reveal delay-1">
+                        <p class="project-tag">E-commerce</p>
+                        <h3>Northlane Storefront</h3>
+                        <p>A conversion-focused storefront with search, cart persistence, and secure checkout workflows.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="text-link">Live Demo</a>
+                            <a href="#" class="text-link">GitHub</a>
+                        </div>
+                    </article>
+                    <article class="project reveal delay-2">
+                        <p class="project-tag">Productivity App</p>
+                        <h3>FocusBoard</h3>
+                        <p>A task planning app with calendar sync, drag-and-drop prioritization, and collaborative
+                            workspaces.</p>
+                        <div class="project-links">
+                            <a href="#" class="text-link">Live Demo</a>
+                            <a href="#" class="text-link">GitHub</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-soft">
+            <div class="container split">
+                <div class="reveal">
+                    <p class="eyebrow">CONTACT</p>
+                    <h2 class="section-title">Have a project in mind?</h2>
+                    <p>Send a message with your goals, timeline, and constraints. I usually respond within 24 hours.</p>
+                </div>
+                <form class="contact-form reveal delay-1">
+                    <label>
+                        Name
+                        <input type="text" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        Message
+                        <textarea placeholder="Tell me about your project" required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <p>&copy; 2026 Kiruthick. All rights reserved.</p>
+            <a class="text-link" href="#hero">Back to top</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
